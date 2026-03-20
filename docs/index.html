@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SipCue — Policies</title>
+    <meta name="robots" content="noindex, nofollow">
+    <style>
+        :root {
+            --accent: #3fd4ed;
+            --bg: #0c1016;
+            --panel: #131a24;
+            --text: #edf2f7;
+            --muted: #a0aec0;
+            --border: rgba(255, 255, 255, 0.08);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background:
+                radial-gradient(circle at top, rgba(63, 212, 237, 0.12), transparent 30rem),
+                var(--bg);
+            color: var(--text);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+            padding: 2rem;
+        }
+        .hero {
+            max-width: 560px;
+            background: var(--panel);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 2.5rem 2rem;
+            box-shadow: 0 20px 45px rgba(15, 23, 42, 0.24);
+        }
+        .icon { font-size: 5rem; margin-bottom: 1rem; }
+        h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+        .tagline { color: var(--muted); font-size: 1.05rem; margin-bottom: 2rem; }
+        .links { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+        .links a {
+            padding: 0.7rem 1.5rem; border-radius: 10px;
+            text-decoration: none; font-weight: 600; font-size: 0.95rem;
+        }
+        .links a.primary { background: var(--accent); color: #fff; }
+        .links a.secondary { border: 1px solid var(--muted); color: var(--text); }
+        .footer { margin-top: 3rem; color: var(--muted); font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="icon">💧</div>
+        <h1>SipCue</h1>
+        <p class="tagline">Reference pages for SipCue privacy and support information.</p>
+        <div class="links">
+            <a href="privacy.html" class="secondary">Privacy Policy</a>
+            <a href="support.html" class="primary">Support</a>
+        </div>
+        <p class="footer">&copy; 2026 Spring Data Limited</p>
+    </div>
+</body>
+</html>

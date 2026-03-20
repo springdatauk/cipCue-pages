@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SipCue — Support</title>
+    <meta name="robots" content="noindex, nofollow">
+    <style>
+        :root {
+            --accent: #3fd4ed;
+            --bg: #f4f7fb;
+            --text: #102030;
+            --muted: #667085;
+            --card: #ffffff;
+            --border: rgba(16, 32, 48, 0.08);
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #0c1016;
+                --text: #edf2f7;
+                --muted: #a0aec0;
+                --card: #131a24;
+                --border: rgba(255, 255, 255, 0.08);
+            }
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background:
+                radial-gradient(circle at top, rgba(63, 212, 237, 0.12), transparent 32rem),
+                var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            padding: 2rem 1rem 3rem;
+        }
+        .container { max-width: 760px; margin: 0 auto; }
+        .shell {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 2rem;
+            box-shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
+        }
+        .eyebrow {
+            display: inline-block;
+            margin-bottom: 0.85rem;
+            padding: 0.35rem 0.8rem;
+            background: rgba(63, 212, 237, 0.14);
+            color: var(--accent);
+            border-radius: 999px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+        h1 { font-size: clamp(2rem, 4vw, 2.8rem); margin-bottom: 0.35rem; }
+        h2 { font-size: 1.15rem; margin-top: 2rem; margin-bottom: 0.75rem; color: var(--text); }
+        p { margin-bottom: 1rem; }
+        .subtitle { color: var(--muted); font-size: 0.98rem; margin-bottom: 1.8rem; max-width: 42rem; }
+        a { color: var(--accent); }
+        .faq { background: rgba(63, 212, 237, 0.05); border-radius: 16px; padding: 1.25rem; margin-bottom: 1rem; border: 1px solid rgba(63, 212, 237, 0.12); }
+        .faq strong { display: block; margin-bottom: 0.3rem; }
+        .note {
+            margin-top: 1.5rem;
+            padding: 1rem 1.1rem;
+            background: rgba(16, 32, 48, 0.03);
+            border-radius: 16px;
+            border: 1px solid var(--border);
+            color: var(--muted);
+        }
+        .footer {
+            margin-top: 2.5rem;
+            color: var(--muted);
+            font-size: 0.85rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="shell">
+            <p class="eyebrow">SipCue</p>
+            <h1>Support</h1>
+            <p class="subtitle">Self-service help for SipCue. The app is designed to work without an account, without cloud setup, and without any external services.</p>
+
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq">
+                <strong>How do I unlock SipCue Pro?</strong>
+                <p>Open the Pro screen from History or Settings and confirm the one-time lifetime purchase through Apple. If you already bought it before, use Restore Purchases in Settings.</p>
+            </div>
+
+            <div class="faq">
+                <strong>How do I restore my purchase?</strong>
+                <p>Open Settings and tap Restore Purchases. Make sure your device is signed in with the same Apple ID that was used for the original purchase.</p>
+            </div>
+
+            <div class="faq">
+                <strong>How do reminders work?</strong>
+                <p>SipCue uses local notifications on your device. You can turn reminders on or off in Settings and choose the interval and active hours. Reminder delivery still follows your iPhone or iPad notification settings.</p>
+            </div>
+
+            <div class="faq">
+                <strong>Does SipCue work with Apple Health?</strong>
+                <p>Yes. If you enable Health access, SipCue can write the water intake you log to Apple Health. SipCue does not read unrelated health information.</p>
+            </div>
+
+            <div class="faq">
+                <strong>Where is my data stored?</strong>
+                <p>Your logs, settings, and custom containers are stored locally on your device. SipCue does not require an account and does not sync your data to a Spring Data Limited server.</p>
+            </div>
+
+            <div class="faq">
+                <strong>Can I use SipCue on iPad?</strong>
+                <p>Yes. SipCue supports both iPhone and iPad with layouts that adapt to larger screens.</p>
+            </div>
+
+            <div class="faq">
+                <strong>How do I remove my data?</strong>
+                <p>You can delete entries inside the app, or remove the app from your device to erase the data stored locally by SipCue.</p>
+            </div>
+
+            <div class="note">
+                SipCue support information is intentionally kept minimal. For purchase-related issues, Apple purchase history and the in-app Restore Purchases action are the primary recovery paths.
+            </div>
+
+            <p class="footer">
+                &copy; 2026 Spring Data Limited.<br>
+                <a href="privacy.html">Privacy Policy</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
